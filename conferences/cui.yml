@@ -53,3 +53,17 @@
   start: 2026-07-21
   end: 2026-07-24
   sub: HCI
+
+- title: CUI
+  year: 2027
+  id: cui27
+  full_name: Conversational User Interfaces
+  link: https://cui.acm.org/2027/
+  deadline: '2027-03-04 23:59:59'
+  abstract_deadline: '2027-02-25 23:59:59'
+  timezone: UTC-12
+  place: Swansea, Wales, United Kingdom
+  date: July, 26-28, 2027
+  start: 2027-07-26
+  end: 2027-07-28
+  sub: HCI

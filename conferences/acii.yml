@@ -33,3 +33,16 @@
   start: 2025-10-08
   end: 2025-10-11
   sub: HCI
+
+- title: ACII
+  year: 2027
+  id: acii2027
+  link: https://acii-conf.net/2027/index.php/call-for-papers/
+  deadline: '2027-03-07 23:59:59'
+  abstract_deadline: '2027-03-01 23:59:59'
+  timezone: UTC-12
+  place: Dublin, Ireland
+  date: September, 1-4, 2027
+  start: 2027-09-01
+  end: 2027-09-04
+  sub: HCI

@@ -75,3 +75,17 @@
   start: 2026-10-05
   end: 2026-10-09
   sub: XR
+
+- title: ISMAR
+  year: 2027
+  id: ismar27
+  link: https://www.ieeeismar.net/2027/call-for-papers/
+  deadline: '2027-03-15 23:59:59'
+  abstract_deadline: '2027-03-08 23:59:59'
+  timezone: UTC-12
+  place: Kobe, Japan
+  date: October, 11-15, 2027
+  start: 2027-10-11
+  end: 2027-10-15
+  sub: XR
+  note: Tentative submission dates
